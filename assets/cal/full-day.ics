@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//SVMF//Aspects of Sri Krishna 2026//EN
+BEGIN:VEVENT
+UID:full-day-2026@aspects-of-sri-krishna-2026.svmf.in
+DTSTAMP:20261223T150124Z
+DTSTART:20261225T040000Z
+DTEND:20261225T120000Z
+SUMMARY:Seminar on Aspects of Sri Krishna: What Krishna Means to Me
+DESCRIPTION:The full day\, from the inauguration to the valedictory.\n\nWat
+ ch live on YouTube: https://live.svmf.in/krishna-conference?go=calendar.fu
+ ll-day.yt-2026-12-25\nOr join on Zoom: https://us02web.zoom.us/j/876921352
+ 67?pwd=UmNlTGhVVkhBdHpMM05aWkNSUXRwZz09 (Meeting ID 876 9213 5267\, passwo
+ rd Krishna)\n\nSeminar on Aspects of Sri Krishna: What Krishna Means to Me
+ . Sri Vishnu Mohan Foundation\, 7/15\, New Giri Road\, T. Nagar\, Chennai 
+ 600017. All are welcome.
+LOCATION:Sri Vishnu Mohan Foundation\, 7/15\, New Giri Road\, T. Nagar\, Ch
+ ennai 600017
+URL:https://live.svmf.in/krishna-conference?go=calendar.full-day.yt-2026-12
+ -25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Seminar on Aspects of Sri Krishna: What Krishna Means to Me
+END:VALARM
+END:VEVENT
+END:VCALENDAR
