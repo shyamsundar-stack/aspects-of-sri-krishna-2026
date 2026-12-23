@@ -9,10 +9,11 @@ Same layout, components and tracking as the Chidagni 2026 page. Plain HTML, CSS 
 
 ## Before sharing
 
-1. Create the Switchy link above. Every share note, calendar entry and card uses it.
-   Set its UTM tags to source `invitation`, medium `link`, campaign `krishnaconference2026`.
-2. Paste the day's YouTube link into `STREAMS` in `assets/js/main.js` (key `2026-12-25`).
-   Until then the live player shows Zoom and YouTube buttons.
+1. Done: the Switchy link is live.
+2. Done: the YouTube stream is scheduled on SVMF for 9:15 am and set in `STREAMS` (https://www.youtube.com/watch?v=AsANmPixmA8).
+   Auto-start and auto-stop are off. The technician must attach a stream key (or Restream) to this stream and press Go live;
+   a new broadcast would have a different link. After a schedule change run `python _source/make_youtube.py`
+   and paste the new text into YouTube.
 3. Points to confirm with the organisers:
    - The speaker sheet (used here) has Shri. M. K. Sudarshan at 4:00 pm and the valedictory at 4:45 pm.
      The printed schedule omits him and has the valedictory at 4:15 pm. The printed schedule page is not on the site.
