@@ -5,10 +5,10 @@ METHOD:PUBLISH
 PRODID:-//SVMF//Aspects of Sri Krishna 2026//EN
 BEGIN:VEVENT
 UID:shukla-2026@aspects-of-sri-krishna-2026.svmf.in
-DTSTAMP:20261223T150124Z
+DTSTAMP:20261224T071458Z
 DTSTART:20261225T054500Z
 DTEND:20261225T061500Z
-SUMMARY:Sri Krishna seminar: Dr. Rajaneesh Kumar Shukla\, Plenary talk
+SUMMARY:Sri Krishna seminar: Prof. Rajaneesh Kumar Shukla\, Plenary talk
 DESCRIPTION:Plenary talk\n\nWatch live on YouTube: https://live.svmf.in/kri
  shna-conference?go=calendar.shukla.yt-2026-12-25\nOr join on Zoom: https:/
  /us02web.zoom.us/j/87692135267?pwd=UmNlTGhVVkhBdHpMM05aWkNSUXRwZz09 (Meeti
@@ -22,7 +22,8 @@ URL:https://live.svmf.in/krishna-conference?go=calendar.shukla.yt-2026-12-2
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:Sri Krishna seminar: Dr. Rajaneesh Kumar Shukla\, Plenary talk
+DESCRIPTION:Sri Krishna seminar: Prof. Rajaneesh Kumar Shukla\, Plenary tal
+ k
 END:VALARM
 END:VEVENT
 END:VCALENDAR

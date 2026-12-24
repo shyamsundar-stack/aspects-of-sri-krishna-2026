@@ -14,13 +14,9 @@ Same layout, components and tracking as the Chidagni 2026 page. Plain HTML, CSS 
    Auto-start and auto-stop are off. The technician must attach a stream key (or Restream) to this stream and press Go live;
    a new broadcast would have a different link. After a schedule change run `python _source/make_youtube.py`
    and paste the new text into YouTube.
-3. Points to confirm with the organisers:
-   - The speaker sheet (used here) has Shri. M. K. Sudarshan at 4:00 pm and the valedictory at 4:45 pm.
-     The printed schedule omits him and has the valedictory at 4:15 pm. The printed schedule page is not on the site.
-   - Dr. Radha Raghunathan follows the updated sheet; print says Raghunandan.
-   - Ms. Swapna Nair follows print and the participant list; the sheet's schedule says Dr.
-   - "Samapurnananda Sanskrit University" is as printed; the usual spelling is Sampurnanand.
-   - "many versus" in the printed note is corrected to "many verses".
+3. Names, designations, times and the About note match the final brochure (24 December 2026). Beyond the brochure, the page
+   keeps the talk topics and the master of ceremonies from the speaker sheet.
+   - To confirm: "Samapurnananda Sanskrit University" is as printed; the speaker's own bio says Sampurnanand.
 
 ## Changing the schedule
 

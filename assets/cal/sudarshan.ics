@@ -5,10 +5,10 @@ METHOD:PUBLISH
 PRODID:-//SVMF//Aspects of Sri Krishna 2026//EN
 BEGIN:VEVENT
 UID:sudarshan-2026@aspects-of-sri-krishna-2026.svmf.in
-DTSTAMP:20261223T150124Z
+DTSTAMP:20261224T071458Z
 DTSTART:20261225T103000Z
 DTEND:20261225T110000Z
-SUMMARY:Sri Krishna seminar: Shri. M. K. Sudarshan\, Plenary talk
+SUMMARY:Sri Krishna seminar: Shri. M K Sudarshan\, Plenary talk
 DESCRIPTION:Plenary talk\n\nWatch live on YouTube: https://live.svmf.in/kri
  shna-conference?go=calendar.sudarshan.yt-2026-12-25\nOr join on Zoom: http
  s://us02web.zoom.us/j/87692135267?pwd=UmNlTGhVVkhBdHpMM05aWkNSUXRwZz09 (Me
@@ -22,7 +22,7 @@ URL:https://live.svmf.in/krishna-conference?go=calendar.sudarshan.yt-2026-1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:Sri Krishna seminar: Shri. M. K. Sudarshan\, Plenary talk
+DESCRIPTION:Sri Krishna seminar: Shri. M K Sudarshan\, Plenary talk
 END:VALARM
 END:VEVENT
 END:VCALENDAR
