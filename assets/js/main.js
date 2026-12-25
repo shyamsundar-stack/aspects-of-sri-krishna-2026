@@ -20,7 +20,15 @@
      YouTube buttons in the player instead of an empty frame.
   ------------------------------------------------------------ */
   var STREAMS = {
-    '2026-12-25': 'https://www.youtube.com/watch?v=AsANmPixmA8'
+    '2026-12-25': ''
+  };
+
+  /* Facebook live video for a day with no YouTube broadcast (the numeric id
+     at the end of the video link). YouTube removed the 25 Dec stream
+     (AsANmPixmA8), so that day plays from Facebook. */
+  var FB_PAGE = 'https://www.facebook.com/sripeetam.chennai/videos/';
+  var FACEBOOK = {
+    '2026-12-25': '1734837278191846'
   };
 
   /* Accept whatever YouTube gives you: a bare id, a watch?v= link, a
@@ -243,6 +251,24 @@
       mountedDay = day;
       listenForPlay(iframe, day, id);
       track('stream_mount', { festival_day: day, mode: 'embed', video_id: id });
+      return;
+    }
+
+    if (FACEBOOK[day]) {
+      var fb = document.createElement('iframe');
+      /* the plugin lays itself out at a fixed width, so give it the frame's */
+      fb.src = 'https://www.facebook.com/plugins/video.php?href=' +
+        encodeURIComponent(FB_PAGE + FACEBOOK[day] + '/') +
+        '&show_text=false&width=' + Math.max(220, Math.round(frame.clientWidth));
+      fb.title = 'Aspects of Sri Krishna, live stream';
+      fb.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share; fullscreen';
+      fb.allowFullscreen = true;
+      fb.scrolling = 'no';
+      frame.innerHTML = '';
+      frame.appendChild(fb);
+      player.classList.remove('has-ways');
+      mountedDay = day;
+      track('stream_mount', { festival_day: day, mode: 'embed_facebook', video_id: FACEBOOK[day] });
       return;
     }
 
