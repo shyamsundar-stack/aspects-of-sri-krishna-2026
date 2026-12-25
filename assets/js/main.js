@@ -28,7 +28,7 @@
      (AsANmPixmA8), so that day plays from Facebook. */
   var FB_PAGE = 'https://www.facebook.com/sripeetam.chennai/videos/';
   var FACEBOOK = {
-    '2026-12-25': '1734837278191846'
+    '2026-12-25': '1660145788643453'
   };
 
   /* Accept whatever YouTube gives you: a bare id, a watch?v= link, a
